@@ -1,0 +1,144 @@
+.custom-accordion-header {
+    background-color: #e9ecef;
+    color: #212529;
+    border: none;
+    border-radius: 0.375rem 0.375rem 0 0;
+    padding: 1rem 1.25rem;
+    font-weight: bold;
+    text-align: left;
+  }
+  
+  .accordion-button:not(.collapsed) {
+    background-color: #e9ecef;
+    color: #212529;
+    box-shadow: none;
+  }
+  
+  .accordion-button:focus {
+    box-shadow: none;
+  }
+  
+  .accordion-item {
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    border-radius: 0.375rem;
+  }
+  
+  .accordion-body {
+    border-top: 1px solid rgba(0, 0, 0, 0.125);
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 0 0 0.375rem 0.375rem;
+  }
+  
+  .custom-link {
+    font-size: 0.9em;
+    margin-top: -0.5rem;
+  }
+  
+  .form-control,
+  .form-select {
+    border-radius: 0.25rem;
+    padding: 0.5rem 0.75rem;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+    font-size: 1rem !important;
+}
+  
+  label {
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+  }
+
+  .custom-accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    text-align: left;
+}
+.custom-accordion-header .title {
+    flex-grow: 1;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+    font-size: 1.25rem !important;
+}
+.custom-accordion-header .custom-link {
+    font-size: 0.875rem;
+    color: #2b2b2c !important;
+    text-decoration: none;
+    margin-left: 10px;
+}
+.accordion-body {
+    padding: 1.25rem;
+}
+
+.recent-activity-card {
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+    padding: 1rem;
+}
+.status-badge {
+    padding: .35em .65em;
+    border-radius: .25rem;
+    font-weight: 600;
+    font-size: .75em;
+    text-align: center;
+}
+.status-badge.active {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+.status-badge.inactive {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.form-check-input.status-toggle {
+    height: 1.5rem;
+    width: 3rem;
+    margin-right: .5rem;
+    cursor: pointer;
+}
+.form-check-label.status-label {
+    font-weight: bold;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+}
+.form-switch .form-check-input:checked {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+.form-switch .form-check-input {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+.text-success {
+    color: #198754 !important;
+}
+.text-danger {
+    color: #dc3545 !important;
+}
+
+.modal-backdrop.show {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.15); /* Very transparent */
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-dialog {
+    background: white;
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    max-width: 380px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+    border: 3px solid #fff;
+}
+
+  
+  

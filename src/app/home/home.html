@@ -1,0 +1,37 @@
+<div class="container my-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="mb-0">User List</h2>
+    <button class="btn btn-primary" (click)="goToAddEmployee()">Add Employee</button>
+  </div>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>Username</th>
+        <th>Email</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of pagedUsers">
+        <td>{{ user.username }}</td>
+        <td>{{ user.email }}</td>
+        <td>
+          <button class="btn btn-sm btn-secondary" (click)="editUser(user)">Edit</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <nav *ngIf="totalPages > 1" aria-label="User table pagination">
+    <ul class="pagination justify-content-center">
+      <li class="page-item" [class.disabled]="currentPage === 1">
+        <button class="page-link" (click)="prevPage()" [disabled]="currentPage === 1">Previous</button>
+      </li>
+      <li class="page-item disabled">
+        <span class="page-link">Page {{currentPage}} of {{totalPages}}</span>
+      </li>
+      <li class="page-item" [class.disabled]="currentPage === totalPages">
+        <button class="page-link" (click)="nextPage()" [disabled]="currentPage === totalPages">Next</button>
+      </li>
+    </ul>
+  </nav>
+</div>

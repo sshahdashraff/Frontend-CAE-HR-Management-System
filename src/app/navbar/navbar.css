@@ -1,0 +1,42 @@
+.custom-navbar-bg {
+    background-color: #e6edf5;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border-radius: 0 0 1rem 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 1100;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #212529 !important;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.nav-link {
+    font-size: 1.08rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    transition: background 0.2s, color 0.2s;
+    padding: 0.5rem 1rem;
+}
+
+.nav-link:hover, .nav-link:focus {
+    color: #fff !important;
+    background: #0d6efd;
+    text-decoration: none;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    background: #0d6efd;
+    color: #fff !important;
+}

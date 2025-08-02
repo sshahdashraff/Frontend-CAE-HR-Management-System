@@ -1,0 +1,90 @@
+.container {
+    padding: 32px 12px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.upload-section {
+    margin-bottom: 36px;
+    background: #f8fafc;
+    border-radius: 1rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    padding: 2rem 1.5rem;
+}
+
+.upload-section h4 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #0d6efd;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.drop-zone {
+    border: 2.5px dashed #0d6efd;
+    background: #e6edf5;
+    padding: 32px 16px;
+    text-align: center;
+    border-radius: 0.75rem;
+    margin: 18px 0 10px 0;
+    transition: border-color 0.2s, background 0.2s;
+    position: relative;
+}
+
+.drop-zone:hover, .drop-zone:focus-within {
+    border-color: #0a58ca;
+    background: #f0f6ff;
+}
+
+.drop-zone p {
+    margin: 0;
+    color: #333;
+    font-size: 1.08rem;
+}
+
+.drop-zone::before {
+    content: "";
+    display: block;
+    margin: 0 auto 12px auto;
+    width: 40px;
+    height: 40px;
+    background: url('data:image/svg+xml;utf8,<svg fill="%230d6efd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 16v-8m0 0l-4 4m4-4l4 4" stroke="%230d6efd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="3" width="18" height="18" rx="4" stroke="%230d6efd" stroke-width="2" fill="none"/></svg>') no-repeat center/contain;
+}
+
+.status-message {
+    color: #198754;
+    background: #e9f7ef;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    margin-top: 10px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.file-info {
+    font-size: 0.97em;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.btn {
+    margin-top: 10px;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    font-size: 1.05rem;
+    padding: 0.5rem 1.5rem;
+    box-shadow: 0 2px 8px rgba(13,110,253,0.07);
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary {
+    background: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background: #0a58ca;
+    color: #fff;
+}  
